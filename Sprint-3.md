@@ -2,10 +2,10 @@ Functional System (Creating the Model)
 21 Feb 2018
 27 Feb 2018
 
-### Sprint Risks
+#### Sprint Risks
 Include risks or challenges for this sprint, if you have any.
 
-### Sprint Retrospective
+#### Sprint Retrospective
 #### what went well?
 Updated the SQL script and created a model based on it.
 Created Github account.
