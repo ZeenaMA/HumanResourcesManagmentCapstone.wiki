@@ -3,7 +3,7 @@ Functional System (Creating the Model)
 27 Feb 2018
 
 #### Sprint Risks
-Include risks or challenges for this sprint, if you have any.
+Redesigning the Entity–relationship diagram ERD
 
 #### Sprint Retrospective
 #### what went well?
