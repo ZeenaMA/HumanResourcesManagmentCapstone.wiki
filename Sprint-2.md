@@ -2,12 +2,12 @@ User Interface Design
 8.Feb.2018
 22.Feb.2018
 
-This sprints challenges are:
+#### Sprint Risks
 1. Time constraints.
 2. Brief prior knowledge regarding User Interface Design related topics such as Flow diagrams and Usability
 Features.
 
-Sprint Retrospective
+#### Sprint Retrospective
 Went well:
 Deliverable completed before due time.
 New topics researched and understood.
