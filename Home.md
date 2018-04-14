@@ -1,1 +1,1 @@
-Welcome to the HumanResourcesManagmentCapstone wiki!
+## This wiki is a documentation of the HumanResourcesManagmentCapstone creation process.
