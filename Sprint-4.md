@@ -1,15 +1,18 @@
-Functional System (Implementation)
-27 Feb 2018
-21 Mar 2018
+* Functional System (Implementation)
+* 27 Feb 2018
+* 21 Mar 2018
 
-#### Sprint Risks
-Learning Mvc.
+### Sprint Risks
 Time constraints both for learning and delivering.  
 
-#### Sprint Retrospective
-#### what went well?
-Five fully functioning controllers 
+## Sprint Retrospective
+### What went well?
+Most controllers created.
+User interface update.
+Bootstrap button colors and size.
 
-#### What did not go well? 
+### What did not go well? 
+Auto calculation for present days based on attendance.
 
-#### How you should improve?
+### How you should improve?
+Ask more questions.
