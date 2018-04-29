@@ -19,6 +19,6 @@ The admin should be able to add more personal information in addition to the bas
 * Implemented basic CRUD (create, read, update, delete) functionalists.
 
 #### What did not go well? 
-The challenges faced in this sprint mainly relate to the updating the database and fixing the relations between some classes. In addition, some difficulty was faced in arranging the user interface of some views. 
+The main challenges faced in this sprint were learning how to use MVC in limited time and correctly implementing the newly learned methods. Furthermore, although the used IDE is equipped with intellisense as a beginner finding errors was not always easy.
 #### How you should improve?
-Find online references to assist creating the user interface. 
+Ask more questions.
