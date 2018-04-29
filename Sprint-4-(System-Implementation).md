@@ -4,7 +4,6 @@
 
 **Start date:** 17 April 2018
 
-***
 ## Sprint Risks
 Time Constraints.
 
