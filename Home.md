@@ -1,1 +1,1 @@
-## This wiki is a documentation of the HumanResourcesManagmentCapstone creation process.
+This wiki is created for documentation the HumanResourcesManagmentCapstone creation process. It includes duration of the sprints what was accomplished in each sprint along with the difficulties faced.
