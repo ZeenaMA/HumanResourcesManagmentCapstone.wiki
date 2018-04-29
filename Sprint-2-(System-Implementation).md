@@ -4,7 +4,6 @@
 
 **End date:** 20 March 2018
 
-***
 ## Sprint Risks
 Redesigning the Entity–relationship diagram ERD
 
