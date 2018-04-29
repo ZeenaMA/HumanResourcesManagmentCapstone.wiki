@@ -2,7 +2,7 @@
 
 **Start date:** 21 March 2018
 
-**Start date:** 4 April 2018
+**End date:** 4 April 2018
 
 ***
 ## Sprint Risks
