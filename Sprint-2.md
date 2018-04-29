@@ -1,20 +1,24 @@
-User Interface Design
-8.Feb.2018
-22.Feb.2018
+## Sprint duration
 
-#### Sprint Risks
-1. Time constraints.
-2. Brief prior knowledge regarding User Interface Design related topics such as Flow diagrams and Usability
-Features.
+**Start date:** 06 March 2018
 
-#### Sprint Retrospective
-Went well:
-Deliverable completed before due time.
-New topics researched and understood.
+**Start date:** 20 March 2018
 
-Did not go well:
-Deliverable was not revised.
+***
+## Sprint Risks
+Redesigning the Entity–relationship diagram ERD
 
-Improvement:
-consultation with project manager.
 
+## Sprint Backlog
+Use cases implemented in this sprint are  **_12 and 13_** as part of the user profile creation process.
+The admin should be able to add more personal information in addition to the basic employee information.  
+## Sprint Retrospective
+#### what went well?
+* Created the employee controller.
+* Updated some default MVC5 features such as password sittings.
+* Implemented basic CRUD (create, read, update, delete) functionalists.
+
+#### What did not go well? 
+The challenges faced in this sprint mainly relate to the updating the database and fixing the relations between some classes. In addition, some difficulty was faced in arranging the user interface of some views. 
+#### How you should improve?
+Find online references to assist creating the user interface. 
