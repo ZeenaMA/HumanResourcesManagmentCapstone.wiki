@@ -15,7 +15,7 @@ Use cases implemented in this sprint are  **_ 6, 7, 8 and 11_**, relates to eval
 #### What went well? 
 * Evaluation finalized (_use case 6_)
 * Salary calculation finalized  (_use case 11_)
-* Login page/ Home page and shared layout updated.
+* User interface of Login page/ Home page and shared layout updated.
 * XML documentation installed.
 
 #### What did not go well? 
